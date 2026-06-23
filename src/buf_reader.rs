@@ -9,9 +9,11 @@ const DEFAULT_BUF_SIZE: usize = 8192; // 8KiB
 
 pub struct BufReader<R> {
     buf: Vec<u8>,
-    // next unconsumed byte in buf (bytes consumed from the current fill)
+    // next unconsumed byte in buf
+    // (bytes consumed from the current fill)
     pos: usize,
-    // valid bytes currently in buf (count from the last read)
+    // valid bytes currently
+    // in buf (count from the last read)
     filled: usize,
     inner: R,
 }

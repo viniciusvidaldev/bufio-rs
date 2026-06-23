@@ -7,8 +7,8 @@ const DEFAULT_BUF_SIZE: usize = 8192; // 8KiB
 pub struct BufWriter<W: Write> {
     buf: Vec<u8>,
     inner: W,
-    // used to control wether it should call flush_buf on
-    // BufWriter Drop
+    // used to control wether it should
+    // call flush_buf on BufWriter Drop
     panicked: bool,
 }
 
